@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickEats Ghana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>QuickEats Ghana 🇬🇭</h1>
+  <p>Delicious food delivered fast</p>
+</header>
+
+<section class="menu">
+  <h2>Menu</h2>
+  <div id="menu-items"></div>
+</section>
+
+<section class="cart">
+  <h2>Your Cart</h2>
+  <div id="cart-items"></div>
+  <h3>Total: <span id="total">₵0.00</span></h3>
+</section>
+
+<section class="order">
+  <h2>Place Order</h2>
+  <form id="orderForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="text" id="address" placeholder="Delivery Address" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <button type="submit">Order Now</button>
+  </form>
+  <p id="message"></p>
+</section>
+
+<script src="script.js"></script>
+<link rel="stylesheet" href="style.css">
+</body>
+</html>
